@@ -1,0 +1,66 @@
+{
+  "defaults": {
+    "url": "https://example.com/",
+    "viewport_w": 1440,
+    "pad_x": 450,
+    "pad_top": 300,
+    "pad_bottom": 300,
+    "bg": "rgb(11,12,12)",
+    "hold": false,
+    "prescroll": true,
+    "settle_ms": 3000,
+    "after_scroll_ms": 0,
+    "warm": 2.5,
+    "fonts_css": null,
+    "font_loads": [
+      "500 16px \"Inter\""
+    ],
+    "block": [
+      "googletagmanager",
+      "google-analytics",
+      "events\\.framer"
+    ],
+    "css": ""
+  },
+  "shots": {
+    "hero": {
+      "warm": 0.5,
+      "cursor": {
+        "color": "light",
+        "path": [
+          {
+            "t": 0.0,
+            "sel": ".chip",
+            "i": 2,
+            "dx": 420,
+            "dy": 330
+          },
+          {
+            "t": 0.95,
+            "sel": ".chip",
+            "i": 2,
+            "click": true,
+            "arc": 30
+          },
+          {
+            "t": 2.45,
+            "sel": ".view-all",
+            "click": true,
+            "arc": 26
+          },
+          {
+            "t": 5.3,
+            "sel": ".generate",
+            "arc": 30
+          }
+        ]
+      }
+    },
+    "features": {
+      "warm": 2.5
+    },
+    "projects": {
+      "scroll_by": 1100
+    }
+  }
+}

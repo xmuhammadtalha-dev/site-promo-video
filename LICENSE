@@ -1,0 +1,33 @@
+Site Promo Video (site-promo-video) — Setframe Design Skill License
+Copyright (c) 2026 Setframe Design (https://setframe.design). All rights reserved.
+
+This repository (the skill instructions in SKILL.md, the scripts in scripts/, the documentation and the example
+videos in examples/, together "the Skill") is the property of Setframe Design. It is published so that people can
+read and use it, not as open-source software.
+
+1. Permitted use. You may download, install and run the Skill, and modify it for your own internal use, to create
+   videos for yourself or for your clients, including paid client work. Videos you create with the Skill are yours;
+   Setframe Design claims no rights in them.
+
+2. Not permitted without prior written permission from Setframe Design:
+   a. selling, sublicensing, renting or otherwise commercially distributing the Skill or any modified version of it,
+      including inside a paid template, course, plugin, marketplace listing or skill bundle;
+   b. republishing or redistributing the Skill, or a substantial part of it, in another repository, package or
+      website, whether as it is or modified;
+   c. removing or altering this notice or the credit to Setframe Design;
+   d. using the names "Setframe" or "Setframe Design", or its logos, to brand or promote a derivative tool or service.
+
+3. Example videos. The videos and images in examples/ show work made with the Skill for Setframe Design and its
+   clients. They may be viewed and linked to, but not downloaded for reuse, re-edited or republished. The websites
+   and brands shown in them belong to their respective owners.
+
+4. Third-party software. The Skill relies on third-party tools (for example Playwright, Chromium, OpenCV, NumPy and
+   FFmpeg) that you install separately under their own licenses. Nothing here changes those licenses.
+
+5. Your responsibility. Only film websites and designs you own or have permission to film, and follow the terms of
+   the sites you film.
+
+6. No warranty. The Skill is provided "as is", without warranty of any kind. In no event shall Setframe Design be
+   liable for any claim, damages or other liability arising from the use of the Skill.
+
+For permissions, partnerships or licensing questions, contact Setframe Design via https://setframe.design.

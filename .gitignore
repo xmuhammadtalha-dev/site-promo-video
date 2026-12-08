@@ -1,0 +1,8 @@
+frames/
+stills/
+cstills/
+cprev/
+plan.json
+node_modules/
+__pycache__/
+*.tmp.mp4
